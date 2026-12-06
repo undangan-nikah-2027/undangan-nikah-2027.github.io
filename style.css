@@ -4,21 +4,24 @@
   box-sizing: border-box;
 }
 
-html {
-  scroll-behavior: smooth;
+html,
+body {
+  min-height: 100%;
+  height: auto;
 }
 
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
+body {
+  font-family: 'Poppins', sans-serif;
   background-color: #f7f1ea;
   background-image: url('background-wedding.jpg');
   background-size: cover;
-  background-position: center;
+  background-position: center top;
   background-repeat: no-repeat;
-  z-index: -1;
-  pointer-events: none;
+  background-attachment: scroll;
+  color: #564a3e;
+  text-align: center;
+  padding-bottom: 92px;
+  overflow-x: hidden;
 }
 
 #petals {
