@@ -8,19 +8,17 @@ html {
   scroll-behavior: smooth;
 }
 
-body {
-  font-family: 'Poppins', sans-serif;
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
   background-color: #f7f1ea;
   background-image: url('background-wedding.jpg');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  background-attachment: scroll;
-  color: #564a3e;
-  text-align: center;
-  padding-bottom: 92px;
-  overflow-x: hidden;
-  min-height: 100vh;
+  z-index: -1;
+  pointer-events: none;
 }
 
 #petals {
