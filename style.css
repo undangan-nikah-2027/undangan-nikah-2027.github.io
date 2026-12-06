@@ -8,20 +8,36 @@ html,
 body {
   min-height: 100%;
   height: auto;
+  scroll-behavior: smooth;
 }
 
 body {
   font-family: 'Poppins', sans-serif;
-  background-color: #f7f1ea;
-  background-image: url('background-wedding.jpg');
-  background-size: cover;
-  background-position: center top;
-  background-repeat: no-repeat;
-  background-attachment: scroll;
+  background-color: #fffcf8;
   color: #564a3e;
   text-align: center;
   padding-bottom: 92px;
   overflow-x: hidden;
+  position: relative;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(255, 252, 248, 0.88) 0%,
+      rgba(250, 245, 239, 0.86) 55%,
+      rgba(247, 241, 234, 0.88) 100%
+    ),
+    url('background-wedding.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: -1;
+  pointer-events: none;
 }
 
 #petals {
@@ -86,7 +102,7 @@ body {
   border-radius: 50%;
   border: 3px solid #d4b48c;
   outline: 5px solid rgba(255, 252, 247, 0.65);
-  background: #fffdf9;
+  background: rgba(255, 252, 248, 0.96);
   box-shadow: 0 12px 28px rgba(120, 92, 70, 0.14);
   overflow: hidden;
 }
@@ -114,7 +130,7 @@ h1.script-title {
   color: #8c5a3c;
   line-height: 1.15;
   margin-bottom: 24px;
-  text-shadow: 0 1px 10px rgba(247, 241, 234, 0.9);
+  text-shadow: 0 1px 10px rgba(255, 252, 248, 0.95);
 }
 
 .guest-prefix {
@@ -282,7 +298,7 @@ h1.script-title {
   border-radius: 50%;
   border: 3px solid #d4b48c;
   outline: 5px solid rgba(255, 252, 247, 0.65);
-  background: #fffdf9;
+  background: rgba(255, 252, 248, 0.96);
   box-shadow: 0 10px 24px rgba(120, 92, 70, 0.14);
   overflow: hidden;
 }
@@ -400,7 +416,7 @@ h1.script-title {
   border: 3px solid #fffdf9;
   box-shadow: 0 10px 24px rgba(92, 68, 48, 0.16);
   overflow: hidden;
-  background: #fffdf9;
+  background: rgba(255, 252, 248, 0.96);
   position: relative;
   z-index: 25;
 }
@@ -614,7 +630,7 @@ h1.script-title {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  background: #fff;
+  background: rgba(255, 252, 248, 0.96);
   color: #4f4236;
   border: 1px solid #d7cfc6;
   border-radius: 10px;
@@ -703,7 +719,7 @@ h1.script-title {
   max-width: 410px;
   width: calc(100% - 32px);
   margin: clamp(-95px, -23vw, -130px) auto 0;
-  background: #fffdf9;
+  background: rgba(255, 252, 248, 0.96);
   border-radius: 16px;
   padding: clamp(20px, 5vw, 26px) clamp(16px, 4.5vw, 22px);
   box-shadow: 0 10px 26px rgba(92, 68, 48, 0.12);
@@ -717,7 +733,7 @@ h1.script-title {
   padding: 11px 14px;
   border: 1px solid #d5d0ca;
   border-radius: 8px;
-  background: #fff;
+  background: rgba(255, 252, 248, 0.96);
   color: #4f4236;
   font-family: 'Poppins', sans-serif;
   font-size: clamp(12.5px, 3.5vw, 13.5px);
@@ -746,7 +762,7 @@ h1.script-title {
   padding: 12px 14px;
   border: 1px solid #d5d0ca;
   border-radius: 8px;
-  background: #fff;
+  background: rgba(255, 252, 248, 0.96);
   color: #4f4236;
   font-family: 'Poppins', sans-serif;
   font-size: clamp(12.5px, 3.5vw, 13.5px);
@@ -776,7 +792,7 @@ h1.script-title {
   padding: 10px 10px;
   border-radius: 8px;
   border: 1px solid #c9c3bc;
-  background: #fff;
+  background: rgba(255, 252, 248, 0.96);
   font-family: 'Poppins', sans-serif;
   font-size: clamp(12px, 3.4vw, 13.5px);
   font-weight: 500;
@@ -830,7 +846,7 @@ h1.script-title {
   padding: 9px 14px;
   border: 1px solid #d5c4b4;
   border-radius: 8px;
-  background: #faf5ef;
+  background: rgba(255, 252, 248, 0.96);
   color: #8c5a3c;
   font-family: 'Poppins', sans-serif;
   font-size: clamp(12px, 3.3vw, 13px);
@@ -915,7 +931,7 @@ h1.script-title {
   margin: 0 auto;
   border-radius: 50%;
   border: 3px solid #fffdf9;
-  background: #fffdf9;
+  background: rgba(255, 252, 248, 0.96);
   box-shadow: 0 10px 24px rgba(92, 68, 48, 0.16);
   overflow: hidden;
 }
@@ -996,7 +1012,7 @@ section {
   position: fixed;
   bottom: 72px;
   right: clamp(14px, 4vw, 22px);
-  background: rgba(255, 250, 245, 0.92);
+  background: rgba(255, 252, 248, 0.96);
   color: #9b7355;
   width: 36px;
   height: 36px;
