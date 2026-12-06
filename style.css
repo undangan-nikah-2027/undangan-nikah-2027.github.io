@@ -1,0 +1,1060 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f7f1ea;
+  background-image: url('../assets/img/background-wedding.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: #564a3e;
+  text-align: center;
+  padding-bottom: 105px;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+#petals {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 85;
+}
+
+/* === COVER RESPONSIF ALA SCREENSHOT REFERENSI === */
+.top {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  padding: clamp(36px, 8vw, 56px) clamp(16px, 4.5vw, 28px) 32px;
+  position: relative;
+  z-index: 20;
+}
+
+.cover-couple-wrap {
+  position: relative;
+  width: clamp(275px, 82vw, 355px);
+  height: clamp(325px, 95vw, 415px);
+  margin: 0 auto clamp(-58px, -15vw, -44px);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(to bottom, #000 72%, rgba(0, 0, 0, 0.45) 89%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 72%, rgba(0, 0, 0, 0.45) 89%, transparent 100%);
+}
+
+.cover-couple-wrap img {
+  width: 55%;
+  height: 100%;
+  object-fit: contain;
+  object-position: bottom center;
+  display: block;
+}
+
+.cover-couple-wrap img.bride-cutout {
+  margin-right: -7%;
+  z-index: 2;
+}
+
+.cover-couple-wrap img.groom-cutout {
+  margin-left: -7%;
+  z-index: 1;
+}
+
+.cover-title-block {
+  position: relative;
+  z-index: 5;
+}
+
+.arch {
+  width: clamp(180px, 56vw, 230px);
+  height: clamp(180px, 56vw, 230px);
+  margin: 0 auto 22px;
+  border-radius: 50%;
+  border: 3px solid #d4b48c;
+  outline: 5px solid rgba(255, 252, 247, 0.65);
+  background: #fffdf9;
+  box-shadow: 0 12px 28px rgba(120, 92, 70, 0.14);
+  overflow: hidden;
+}
+
+.arch img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.label-top {
+  font-size: clamp(11px, 3vw, 12.5px);
+  letter-spacing: clamp(2px, 0.7vw, 3px);
+  color: #6f5d4f;
+  font-weight: 500;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+h1.script-title {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(44px, 13vw, 58px);
+  font-weight: 400;
+  color: #8c5a3c;
+  line-height: 1.15;
+  margin-bottom: 24px;
+  text-shadow: 0 1px 10px rgba(247, 241, 234, 0.9);
+}
+
+.guest-prefix {
+  font-size: clamp(12.5px, 3.5vw, 14px);
+  color: #665648;
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.guest-name {
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(16px, 4.5vw, 19px);
+  font-weight: 600;
+  color: #4f4236;
+  line-height: 1.4;
+  margin-bottom: 24px;
+}
+
+.btn-save {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #9c6f50;
+  color: #fff;
+  padding: 12px 26px;
+  border-radius: 24px;
+  text-decoration: none;
+  font-size: clamp(13px, 3.6vw, 14px);
+  font-weight: 500;
+  line-height: 1.2;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(128, 90, 62, 0.24);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.btn-save-icon {
+  width: 21px;
+  height: 21px;
+  stroke: #fff;
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex-shrink: 0;
+}
+
+.btn-save:hover {
+  background: #8b6043;
+}
+
+.btn-save:active {
+  transform: scale(0.97);
+}
+
+/* === PAGE AWAL ISI UNDANGAN ALA GAMBAR === */
+.opening-page {
+  padding-top: clamp(28px, 6vw, 48px);
+}
+
+.opening-couple {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(42px, 12.5vw, 56px);
+  font-weight: 400;
+  color: #8c5a3c;
+  line-height: 1.15;
+  margin-top: 4px;
+  margin-bottom: 14px;
+}
+
+.opening-lead {
+  max-width: 310px;
+  margin: 0 auto 18px;
+  font-size: clamp(12.5px, 3.5vw, 14px);
+  line-height: 1.65;
+  color: #5b4e42;
+}
+
+.opening-date {
+  font-size: clamp(13px, 3.6vw, 14.5px);
+  font-weight: 600;
+  color: #564a3e;
+  margin-bottom: 18px;
+}
+
+.btn-save-date {
+  display: inline-block;
+  background: #9c6f50;
+  color: #fff;
+  padding: 10px 26px;
+  border-radius: 22px;
+  text-decoration: none;
+  font-size: clamp(12px, 3.4vw, 13.5px);
+  font-weight: 500;
+  box-shadow: 0 6px 16px rgba(128, 90, 62, 0.22);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.btn-save-date:hover {
+  background: #8b6043;
+}
+
+/* === DALIL & SALAM PEMBUKA ALA GAMBAR === */
+.dalil-section {
+  max-width: 100%;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.dalil-banner {
+  background: #9c7a5c;
+  color: #fffdf9;
+  padding: clamp(28px, 7vw, 40px) clamp(22px, 7vw, 44px);
+}
+
+.dalil-text {
+  max-width: 430px;
+  margin: 0 auto;
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: clamp(15px, 4.1vw, 17.5px);
+  line-height: 1.65;
+  color: #fffdf9;
+}
+
+.dalil-source {
+  margin-top: 16px;
+  font-family: 'Poppins', sans-serif;
+  font-style: normal;
+  font-size: clamp(12px, 3.3vw, 13.5px);
+  font-weight: 500;
+  color: #f9efe4;
+}
+
+.salam-block {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: clamp(32px, 8vw, 48px) clamp(20px, 6vw, 36px) clamp(18px, 4vw, 24px);
+}
+
+.salam-title {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(32px, 9.2vw, 40px);
+  font-weight: 400;
+  color: #8c5a3c;
+  line-height: 1.2;
+  margin-bottom: 14px;
+}
+
+.salam-desc {
+  max-width: 340px;
+  margin: 0 auto;
+  font-size: clamp(12.5px, 3.5vw, 14px);
+  line-height: 1.7;
+  color: #5b4e42;
+}
+
+/* === PROFIL MEMPELAI TANPA IG === */
+.bride-photo {
+  width: clamp(180px, 54vw, 220px);
+  height: clamp(180px, 54vw, 220px);
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  border: 3px solid #d4b48c;
+  outline: 5px solid rgba(255, 252, 247, 0.65);
+  background: #fffdf9;
+  box-shadow: 0 10px 24px rgba(120, 92, 70, 0.14);
+  overflow: hidden;
+}
+
+.bride-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+}
+
+.separator-amp {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+  font-size: clamp(22px, 6vw, 28px);
+  color: #7c6652;
+  margin: 22px auto;
+}
+
+/* === LOVE STORY ALA GAMBAR === */
+.love-story-heading {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(38px, 11vw, 48px);
+  font-weight: 400;
+  color: #8c5a3c;
+  line-height: 1.2;
+  margin-bottom: 24px;
+}
+
+.story-item {
+  max-width: 360px;
+  margin: 0 auto 24px;
+}
+
+.story-sub {
+  display: inline-block;
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(14px, 3.9vw, 15.5px);
+  font-weight: 500;
+  color: #8c5a3c;
+  border-top: 1px solid rgba(156, 118, 90, 0.65);
+  border-bottom: 1px solid rgba(156, 118, 90, 0.65);
+  padding: 6px 28px;
+  margin-bottom: 14px;
+}
+
+.story-copy {
+  font-size: clamp(12.5px, 3.5vw, 13.8px);
+  line-height: 1.65;
+  color: #6f6052;
+}
+
+/* === SAVE THE DATE, AKAD & RESEPSI ALA GAMBAR === */
+.save-date-section {
+  max-width: 100%;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.save-date-banner {
+  background: #9c7a5c;
+  color: #fffdf9;
+  padding: clamp(28px, 7vw, 38px) clamp(18px, 5vw, 32px) clamp(120px, 28vw, 165px);
+}
+
+.save-date-heading {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(36px, 10.5vw, 46px);
+  font-weight: 400;
+  color: #fffdf9;
+  line-height: 1.2;
+  margin-bottom: 18px;
+}
+
+.count {
+  display: flex;
+  justify-content: center;
+  gap: clamp(8px, 2.4vw, 14px);
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.count div {
+  background: transparent;
+  border: 1px solid rgba(255, 253, 249, 0.72);
+  color: #fffdf9;
+  border-radius: 12px;
+  padding: clamp(10px, 2.8vw, 14px) 6px;
+  flex: 1 1 0;
+  max-width: 82px;
+  box-shadow: none;
+}
+
+.count b {
+  font-size: clamp(18px, 5vw, 23px);
+  font-weight: 500;
+  display: block;
+  line-height: 1.2;
+}
+
+.count span {
+  font-size: clamp(10.5px, 2.9vw, 12px);
+  color: #f9efe4;
+  display: block;
+  margin-top: 3px;
+}
+
+.event-photo-wrap {
+  max-width: 420px;
+  width: calc(100% - 36px);
+  margin: clamp(-102px, -24vw, -138px) auto 0;
+  border-radius: 16px;
+  border: 3px solid #fffdf9;
+  box-shadow: 0 10px 24px rgba(92, 68, 48, 0.16);
+  overflow: hidden;
+  background: #fffdf9;
+  position: relative;
+  z-index: 25;
+}
+
+.event-photo-wrap img {
+  width: 100%;
+  height: clamp(230px, 64vw, 310px);
+  object-fit: cover;
+  display: block;
+}
+
+.event-detail-block {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: clamp(26px, 6.5vw, 36px) clamp(20px, 6vw, 36px);
+}
+
+.event-script-heading {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(36px, 10.5vw, 46px);
+  font-weight: 400;
+  color: #8c5a3c;
+  line-height: 1.2;
+  margin-bottom: 14px;
+}
+
+.event-date {
+  font-size: clamp(13px, 3.6vw, 14.5px);
+  font-weight: 600;
+  color: #5b4e42;
+  margin-bottom: 12px;
+}
+
+.event-time {
+  font-size: clamp(12.5px, 3.5vw, 14px);
+  color: #655547;
+  line-height: 1.6;
+  margin-bottom: 14px;
+}
+
+.event-venue {
+  font-size: clamp(12.5px, 3.5vw, 14px);
+  color: #655547;
+  line-height: 1.7;
+  margin-bottom: 18px;
+}
+
+.event-venue b {
+  color: #4f4236;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.btn-location {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  background: #b58d6d;
+  color: #fff;
+  padding: 10px 24px;
+  border-radius: 22px;
+  text-decoration: none;
+  font-size: clamp(12px, 3.4vw, 13.5px);
+  font-weight: 500;
+  box-shadow: 0 5px 14px rgba(128, 90, 62, 0.2);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.btn-location:hover {
+  background: #9f7758;
+}
+
+.btn-location:active {
+  transform: scale(0.97);
+}
+
+.btn-location svg {
+  width: 14px;
+  height: 14px;
+  fill: #fff;
+  flex-shrink: 0;
+}
+
+.event-divider {
+  width: min(260px, 72vw);
+  height: 1px;
+  background: rgba(169, 130, 99, 0.45);
+  margin: 4px auto;
+}
+
+/* === AMPLOP DIGITAL ALA GAMBAR === */
+.gift-heading {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(38px, 11vw, 48px);
+  font-weight: 400;
+  color: #8c5a3c;
+  line-height: 1.2;
+  margin-bottom: 14px;
+}
+
+.gift-lead {
+  max-width: 350px;
+  margin: 0 auto 20px;
+  font-size: clamp(12.5px, 3.5vw, 13.8px);
+  line-height: 1.65;
+  color: #6d5e50;
+}
+
+.btn-gift-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #b58d6d;
+  color: #fff;
+  padding: 11px 24px;
+  border-radius: 22px;
+  font-size: clamp(12.5px, 3.5vw, 13.5px);
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 5px 14px rgba(128, 90, 62, 0.2);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.btn-gift-toggle:hover {
+  background: #9f7758;
+}
+
+.btn-gift-toggle:active {
+  transform: scale(0.97);
+}
+
+.gift-panel {
+  max-width: 390px;
+  margin: 22px auto 0;
+  display: none;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.bank-card {
+  background: linear-gradient(145deg, #f5f3f0 0%, #ebe6e0 100%);
+  border: 1px solid rgba(196, 178, 160, 0.55);
+  border-radius: 18px;
+  padding: clamp(18px, 4.8vw, 24px);
+  text-align: left;
+  box-shadow: 0 8px 20px rgba(92, 68, 48, 0.08);
+}
+
+.bank-card-top {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.bank-brand {
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(18px, 5vw, 22px);
+  font-weight: 700;
+  font-style: italic;
+  letter-spacing: 0.5px;
+  color: #1c4e9c;
+}
+
+.bank-chip {
+  width: 38px;
+  height: 28px;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #e3c485, #c49b52);
+  border: 1px solid rgba(156, 118, 56, 0.55);
+  margin-bottom: 18px;
+  position: relative;
+}
+
+.bank-chip::before {
+  content: "";
+  position: absolute;
+  inset: 5px 8px;
+  border: 1px solid rgba(110, 78, 28, 0.4);
+  border-radius: 3px;
+}
+
+.bank-number {
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(15px, 4.2vw, 17px);
+  font-weight: 500;
+  letter-spacing: 1px;
+  color: #4f4236;
+  margin-bottom: 6px;
+  word-break: break-all;
+}
+
+.bank-holder {
+  font-size: clamp(12px, 3.4vw, 13.5px);
+  font-weight: 500;
+  letter-spacing: 0.8px;
+  color: #5b4e42;
+  text-transform: uppercase;
+}
+
+.bank-card-bottom {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 10px;
+}
+
+.btn-copy-card {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #fff;
+  color: #4f4236;
+  border: 1px solid #d7cfc6;
+  border-radius: 10px;
+  padding: 7px 14px;
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.btn-copy-card:hover {
+  background: #faf6f2;
+}
+
+.btn-copy-card:active {
+  transform: scale(0.96);
+}
+
+.kado-card {
+  background: linear-gradient(145deg, #f5f3f0 0%, #ebe6e0 100%);
+  border: 1px solid rgba(196, 178, 160, 0.55);
+  border-radius: 18px;
+  padding: clamp(22px, 5.5vw, 28px) clamp(18px, 4.5vw, 22px);
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(92, 68, 48, 0.08);
+}
+
+.kado-icon {
+  font-size: 26px;
+  line-height: 1;
+  margin-bottom: 10px;
+}
+
+.kado-title {
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(15px, 4.2vw, 17px);
+  font-weight: 600;
+  color: #4f4236;
+  margin-bottom: 14px;
+}
+
+.kado-meta {
+  font-size: clamp(12.5px, 3.5vw, 13.8px);
+  line-height: 1.75;
+  color: #5b4e42;
+}
+
+.kado-meta b {
+  color: #4f4236;
+  font-weight: 600;
+}
+
+/* === UCAPKAN SESUATU ALA GAMBAR === */
+.wish-section {
+  max-width: 100%;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.wish-banner {
+  background: #b38c6e;
+  padding: clamp(32px, 8vw, 44px) clamp(18px, 5vw, 32px) clamp(115px, 27vw, 155px);
+  color: #fffdf9;
+}
+
+.wish-heading {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(38px, 11vw, 48px);
+  font-weight: 400;
+  color: #fffdf9;
+  line-height: 1.2;
+  margin-bottom: 6px;
+}
+
+.wish-subtitle {
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(13px, 3.6vw, 14.5px);
+  font-weight: 500;
+  color: #fffdf9;
+}
+
+.wish-box {
+  max-width: 410px;
+  width: calc(100% - 32px);
+  margin: clamp(-95px, -23vw, -130px) auto 0;
+  background: #fffdf9;
+  border-radius: 16px;
+  padding: clamp(20px, 5vw, 26px) clamp(16px, 4.5vw, 22px);
+  box-shadow: 0 10px 26px rgba(92, 68, 48, 0.12);
+  text-align: left;
+  position: relative;
+  z-index: 25;
+}
+
+.wish-input {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1px solid #d5d0ca;
+  border-radius: 8px;
+  background: #fff;
+  color: #4f4236;
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(12.5px, 3.5vw, 13.5px);
+  margin-bottom: 12px;
+  outline: none;
+}
+
+.wish-input:focus,
+.wish-textarea:focus {
+  border-color: #b38c6e;
+}
+
+.wish-alert {
+  background: #fae4e6;
+  color: #c95b63;
+  font-size: clamp(12px, 3.3vw, 13px);
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+.wish-textarea {
+  width: 100%;
+  min-height: 145px;
+  padding: 12px 14px;
+  border: 1px solid #d5d0ca;
+  border-radius: 8px;
+  background: #fff;
+  color: #4f4236;
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(12.5px, 3.5vw, 13.5px);
+  resize: vertical;
+  margin-bottom: 16px;
+  outline: none;
+}
+
+.rsvp-label {
+  font-size: clamp(12.5px, 3.5vw, 13.5px);
+  color: #564a3e;
+  margin-bottom: 10px;
+}
+
+.rsvp-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.rsvp-choice {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 10px;
+  border-radius: 8px;
+  border: 1px solid #c9c3bc;
+  background: #fff;
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(12px, 3.4vw, 13.5px);
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.rsvp-choice.hadir {
+  color: #2e8b57;
+}
+
+.rsvp-choice.hadir.active {
+  background: #eef8f2;
+  border-color: #2e8b57;
+}
+
+.rsvp-choice.tidak {
+  color: #d9434e;
+}
+
+.rsvp-choice.tidak.active {
+  background: #fdf0f1;
+  border-color: #d9434e;
+}
+
+.btn-wish-submit {
+  width: 100%;
+  padding: 11px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #b58d6d;
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(13px, 3.6vw, 14px);
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.btn-wish-submit:hover {
+  background: #9f7758;
+}
+
+.btn-wish-submit:active {
+  transform: scale(0.99);
+}
+
+.btn-wish-wa {
+  width: 100%;
+  margin-top: 8px;
+  padding: 9px 14px;
+  border: 1px solid #d5c4b4;
+  border-radius: 8px;
+  background: #faf5ef;
+  color: #8c5a3c;
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(12px, 3.3vw, 13px);
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.wish-list {
+  margin-top: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.wish-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.wish-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #b58d6d;
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.wish-avatar svg {
+  width: 19px;
+  height: 19px;
+  fill: #fff;
+}
+
+.wish-content {
+  flex: 1;
+  text-align: left;
+}
+
+.wish-author {
+  font-size: clamp(13px, 3.6vw, 14px);
+  font-weight: 600;
+  color: #5b4e42;
+  line-height: 1.3;
+}
+
+.wish-time {
+  font-size: 11px;
+  color: #8e8277;
+  margin-top: 2px;
+  margin-bottom: 4px;
+}
+
+.wish-text {
+  font-size: clamp(12.5px, 3.5vw, 13.5px);
+  color: #564a3e;
+  line-height: 1.5;
+  word-break: break-word;
+}
+
+/* === PENUTUP AKHIR ALA GAMBAR === */
+.closing-section {
+  max-width: 100%;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.closing-banner {
+  background: #b38c6e;
+  padding: clamp(34px, 8.5vw, 48px) clamp(18px, 5vw, 32px) clamp(112px, 26vw, 148px);
+}
+
+.closing-circle {
+  width: clamp(186px, 54vw, 230px);
+  height: clamp(186px, 54vw, 230px);
+  margin: 0 auto;
+  border-radius: 50%;
+  border: 3px solid #fffdf9;
+  background: #fffdf9;
+  box-shadow: 0 10px 24px rgba(92, 68, 48, 0.16);
+  overflow: hidden;
+}
+
+.closing-circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.closing-body {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: clamp(28px, 7vw, 40px) clamp(20px, 6vw, 36px) clamp(16px, 4vw, 24px);
+}
+
+.closing-copy {
+  max-width: 340px;
+  margin: 0 auto 22px;
+  font-size: clamp(12.5px, 3.5vw, 13.8px);
+  line-height: 1.7;
+  color: #6f6052;
+}
+
+.closing-salam {
+  font-size: clamp(13px, 3.6vw, 14.5px);
+  font-weight: 500;
+  color: #5b4e42;
+  margin-bottom: 10px;
+}
+
+.closing-couple {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(36px, 10.5vw, 46px);
+  font-weight: 400;
+  color: #8c5a3c;
+  line-height: 1.2;
+}
+
+/* === ISI UNDANGAN TANPA KARTU (RESPONSIF) === */
+section {
+  width: 100%;
+  max-width: 560px;
+  margin: clamp(20px, 5vw, 32px) auto;
+  padding: 0 clamp(18px, 6vw, 36px);
+  position: relative;
+  z-index: 20;
+}
+
+.blok-isi {
+  padding: clamp(16px, 4vw, 24px) clamp(6px, 2vw, 14px);
+  margin: 8px 0;
+}
+
+.garis-batas {
+  width: min(140px, 42vw);
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(169, 130, 99, 0.55), transparent);
+  margin: 22px auto;
+}
+
+.nama {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(35px, 10.2vw, 45px);
+  color: #8c5a3c;
+  line-height: 1.15;
+}
+
+.ortu {
+  font-size: clamp(12.5px, 3.5vw, 14px);
+  line-height: 1.65;
+  color: #6b5b4d;
+  margin-top: 8px;
+}
+
+.music {
+  position: fixed;
+  bottom: 86px;
+  right: clamp(14px, 4vw, 22px);
+  background: rgba(255, 250, 245, 0.92);
+  color: #9b7355;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1.5px solid #b58d6e;
+  font-size: 12px;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(105, 76, 54, 0.14);
+  z-index: 95;
+  cursor: pointer;
+}
+
+/* === NAVBAR DISAMAKAN DENGAN SCREENSHOT === */
+.nav {
+  display: flex;
+  position: fixed;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: calc(100% - 28px);
+  max-width: 360px;
+  gap: 10px;
+  background: rgba(255, 252, 248, 0.96);
+  border: 1px solid rgba(212, 184, 158, 0.45);
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(92, 68, 48, 0.14);
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 14px;
+  z-index: 99;
+}
+
+.nav a {
+  text-decoration: none;
+  background: #b38c6e;
+  color: #fff;
+  width: 52px;
+  height: 44px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.nav a:hover {
+  background: #9f7758;
+}
+
+.nav a:active {
+  transform: scale(0.94);
+}
+
+.nav svg {
+  width: 20px;
+  height: 20px;
+  stroke: #fff;
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
