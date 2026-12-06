@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Husnul &amp; Khoir - 14 Maret 2027</title>
-  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <title>The Wedding of Husnul &amp; Khoir - 14 Maret 2027</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
   <style>
     * {
       margin: 0;
@@ -157,6 +157,21 @@
       height: 2px;
       background: #c7a589;
       margin: 10px auto 16px;
+    }
+
+    .quote-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: clamp(15px, 4vw, 17px);
+      line-height: 1.75;
+      color: #655547;
+    }
+
+    .quote-source {
+      margin-top: 8px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #8c5a3c;
     }
 
     .nama {
@@ -316,12 +331,13 @@
       <div class="label-top">THE WEDDING OF</div>
       <div class="arch"><img src="foto-pengantin.jpg" alt="Husnul &amp; Khoir"></div>
       <h1 class="script-title">Husnul &amp; Khoir</h1>
-      <p class="lead-copy">Kami berharap Anda menjadi bagian dari hari istimewa kami.</p>
+      <p class="lead-copy">Tanpa mengurangi rasa hormat, kami mengundang Anda untuk hadir pada hari bahagia kami.</p>
       <div class="date-highlight">Minggu, 14 Maret 2027</div>
       <button class="btn-save" onclick="bukaUndangan()">Buka Undangan</button>
       <div class="guest">
-        Kepada Yth:<br>
-        <b id="namaTamu" style="font-size:15.5px;color:#564a3e">Bapak / Ibu / Saudara/i</b><br>
+        Kepada Yth.<br>
+        Bapak / Ibu / Saudara/i<br>
+        <b id="namaTamu" style="font-size:15.5px;color:#564a3e">Tamu Undangan</b><br>
         Di Tempat
       </div>
     </div>
@@ -330,11 +346,16 @@
   <div id="isi" style="display:none">
     <section>
       <div class="blok-isi">
-        <h2>Bismillahirrahmanirrahim</h2>
+        <h2>Assalamu'alaikum Wr. Wb.</h2>
         <div class="divider"></div>
         <p style="font-size:13.5px;line-height:1.8">
-          Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud menyelenggarakan pernikahan putra-putri kami tercinta.
+          Dengan memohon rahmat dan ridho Allah SWT, kami mengundang Bapak/Ibu/Saudara/i untuk menghadiri acara pernikahan putra-putri kami.
         </p>
+        <div class="garis-batas"></div>
+        <p class="quote-text">
+          “Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan-pasangan dari jenismu sendiri, supaya kamu cenderung dan merasa tenteram kepadanya, dan dijadikan-Nya di antaramu rasa kasih dan sayang.”
+        </p>
+        <div class="quote-source">— Q.S. Ar-Rum : 21 —</div>
       </div>
       <div class="garis-batas"></div>
     </section>
@@ -342,6 +363,9 @@
     <section id="love">
       <h2>Mempelai</h2>
       <div class="divider"></div>
+      <p style="font-size:13px;line-height:1.7;color:#6d5e50;margin-bottom:8px">
+        Maha Suci Allah yang telah menciptakan makhluk-Nya berpasang-pasangan. Kami bermaksud melangsungkan pernikahan:
+      </p>
 
       <div class="blok-isi">
         <div class="nama">Husnul Khotimah</div>
@@ -366,11 +390,11 @@
     </section>
 
     <section id="kalender">
-      <h2>Save The Date</h2>
+      <h2>Rangkaian Acara</h2>
       <div class="divider"></div>
 
       <div class="blok-isi">
-        <p>Minggu, 14 Maret 2027</p>
+        <p style="font-size:13.5px;line-height:1.7">Menuju Hari Bahagia Kami</p>
         <div class="count">
           <div><b id="d">0</b><span>Hari</span></div>
           <div><b id="h">0</b><span>Jam</span></div>
@@ -378,65 +402,67 @@
           <div><b id="s">0</b><span>Detik</span></div>
         </div>
         <br>
-        <a class="btn2" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Pernikahan+Husnul+%26+Khoir&dates=20270314T010000Z/20270314T060000Z&details=Pernikahan+Husnul+%26+Khoir+di+Nusawungu+Cilacap&location=Dusun+Sikanco+Nusawungu+Cilacap" target="_blank" rel="noopener noreferrer">Save The Date</a>
+        <a class="btn2" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Pernikahan+Husnul+%26+Khoir&dates=20270314T010000Z/20270314T060000Z&details=Pernikahan+Husnul+%26+Khoir+di+Nusawungu+Cilacap&location=Dusun+Sikanco+Nusawungu+Cilacap" target="_blank" rel="noopener noreferrer">Ingatkan di Kalender</a>
       </div>
 
       <div class="blok-isi">
         <h3>Akad Nikah</h3>
-        <p style="margin:10px 0;line-height:1.7">
+        <p style="margin:10px 0;line-height:1.75;font-size:13.5px">
           Minggu, 14 Maret 2027<br>
-          <b>08.00 - 09.00 WIB</b>
+          <b>Pukul 08.00 - 09.00 WIB</b>
         </p>
       </div>
 
       <div class="blok-isi">
-        <h3>Resepsi</h3>
-        <p style="margin:10px 0;line-height:1.7">
+        <h3>Resepsi Pernikahan</h3>
+        <p style="margin:10px 0;line-height:1.75;font-size:13.5px">
           Minggu, 14 Maret 2027<br>
-          <b>09.00 WIB - Selesai</b>
+          <b>Pukul 09.00 WIB - Selesai</b>
         </p>
       </div>
 
       <div class="blok-isi">
-        <h3>Lokasi</h3>
-        <p style="margin:10px 0;line-height:1.7">
+        <h3>Lokasi Acara</h3>
+        <p style="margin:10px 0;line-height:1.75;font-size:13.5px">
           Kediaman Mempelai Wanita<br>
-          Dusun Sikanco RT 02 / RW 05, Nusawungu, Cilacap
+          Dusun Sikanco RT 02 / RW 05, Kec. Nusawungu, Kab. Cilacap
         </p>
-        <a class="btn2" href="https://www.google.com/maps/search/?api=1&query=Dusun+Sikanco+Nusawungu+Cilacap" target="_blank" rel="noopener noreferrer">Buka Google Maps</a>
+        <a class="btn2" href="https://www.google.com/maps/search/?api=1&query=Dusun+Sikanco+Nusawungu+Cilacap" target="_blank" rel="noopener noreferrer">Lihat Lokasi Maps</a>
       </div>
       <div class="garis-batas"></div>
     </section>
 
     <section id="chat">
-      <h2>RSVP &amp; Ucapan</h2>
+      <h2>Konfirmasi Kehadiran &amp; Ucapan</h2>
       <div class="divider"></div>
       <div class="blok-isi">
-        <input type="text" id="namaRSVP" placeholder="Nama Kamu">
+        <p style="font-size:13px;line-height:1.7;color:#6d5e50;margin-bottom:8px">
+          Merupakan suatu kebahagiaan bagi kami apabila Anda berkenan hadir serta mengirimkan doa dan ucapan terbaik.
+        </p>
+        <input type="text" id="namaRSVP" placeholder="Nama Lengkap Anda">
         <select id="hadirRSVP">
-          <option value="Hadir">Hadir</option>
-          <option value="Berhalangan">Berhalangan</option>
+          <option value="InsyaAllah Hadir">InsyaAllah Hadir</option>
+          <option value="Mohon Maaf Berhalangan">Mohon Maaf Berhalangan</option>
         </select>
-        <textarea id="ucapanRSVP" placeholder="Ucapan / Doa untuk mempelai..."></textarea>
+        <textarea id="ucapanRSVP" placeholder="Tuliskan ucapan selamat &amp; doa restu..."></textarea>
         <button class="btn2" onclick="kirimRSVP()">Kirim via WhatsApp</button>
       </div>
       <div class="garis-batas"></div>
     </section>
 
     <section>
-      <h2>Kirim Hadiah</h2>
+      <h2>Wedding Gift</h2>
       <div class="divider"></div>
       <div class="blok-isi">
-        <p style="font-size:13.5px;line-height:1.7">
-          Doa restu Anda adalah hadiah terindah.<br>
-          Namun jika berkenan memberi tanda kasih:
+        <p style="font-size:13.5px;line-height:1.75">
+          Doa restu Anda merupakan karunia yang sangat berarti bagi kami. Jika memberi adalah ungkapan tanda kasih, Anda dapat menyampaikannya melalui:
         </p>
         <div class="rekening-info">
-          <b>BRI</b><br>
+          <b>Bank BRI</b><br>
           <span class="norek" id="noRekening">801001010401534</span><br>
           <small>a.n Muhamad Khoir</small>
         </div>
-        <button class="btn2" onclick="salinRek()">Salin No. Rekening</button>
+        <button class="btn2" onclick="salinRek()">Salin Nomor Rekening</button>
       </div>
       <div class="garis-batas"></div>
     </section>
@@ -444,11 +470,11 @@
     <section>
       <div class="blok-isi">
         <p style="font-size:13.5px;line-height:1.8">
-          Merupakan suatu kehormatan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu.
+          Atas kehadiran dan doa restu Bapak/Ibu/Saudara/i, kami ucapkan terima kasih yang sebesar-besarnya.
         </p>
         <br>
-        <p>Hormat Kami,</p>
-        <div class="nama" style="font-size:34px">Husnul &amp; Khoir</div>
+        <p style="font-size:13.5px">Wassalamu'alaikum Wr. Wb.</p>
+        <div class="nama" style="font-size:36px;margin-top:8px">Husnul &amp; Khoir</div>
       </div>
     </section>
   </div>
@@ -529,7 +555,7 @@
       const nama = document.getElementById('namaRSVP').value.trim() || document.getElementById('namaTamu').innerText;
       const hadir = document.getElementById('hadirRSVP').value;
       const ucapan = document.getElementById('ucapanRSVP').value.trim();
-      const pesan = `Halo Husnul & Khoir, saya ${nama} konfirmasi ${hadir}. Ucapan: ${ucapan || '-'}`;
+      const pesan = `Assalamu'alaikum Husnul & Khoir, saya ${nama} (${hadir}). Ucapan & Doa: ${ucapan || '-'}`;
       window.open(`https://wa.me/${nomorWA}?text=${encodeURIComponent(pesan)}`, '_blank', 'noopener,noreferrer');
     }
 
